@@ -1,0 +1,14 @@
+{
+  "name": "qr-exam-assignment",
+  "version": "1.0.0",
+  "description": "QR Code generator CLI using Node.js",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "dependencies": {
+    "inquirer": "^9.3.8",
+    "qrcode": "^1.5.4"
+  }
+}
